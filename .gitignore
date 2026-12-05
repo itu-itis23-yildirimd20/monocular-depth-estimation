@@ -1,0 +1,10 @@
+# NYU Depth V2 (~3 GB) and model checkpoints are not tracked
+data/
+checkpoints*/
+*.pth
+*.pt
+*.mat
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env

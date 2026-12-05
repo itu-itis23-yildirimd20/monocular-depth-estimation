@@ -1,0 +1,26 @@
+{
+  "final_da2": {
+    "model_key": "da2_revised",
+    "checkpoint": "checkpoints_revised/depth_anything_v2_best_revised.pth",
+    "role": "main metric-depth model",
+    "reason": "Best DA2 result across raw metric, validation-calibrated metric, per-image affine, and obstacle-relevant metrics."
+  },
+  "final_midas": {
+    "model_key": "midas_revised",
+    "checkpoint": "checkpoints_revised/midas_best_revised.pth",
+    "role": "relative inverse-depth model",
+    "reason": "Best MiDaS result under relative inverse-depth/per-image affine evaluation and slightly better validation-calibrated metric than MiDaS pretrained."
+  },
+  "main_model_keys": [
+    "da2_pretrained",
+    "da2_revised",
+    "midas_pretrained",
+    "midas_revised"
+  ],
+  "important_notes": [
+    "DA2 raw output is treated as metric depth.",
+    "MiDaS raw output is diagnostic-only and should not be interpreted as metric depth in meters.",
+    "Validation-calibrated metric fits calibration only on the validation split, then evaluates on the test split.",
+    "Per-image affine-aligned results use test ground truth for alignment and should be interpreted as relative-geometry analysis, not deployable metric-depth performance."
+  ]
+}

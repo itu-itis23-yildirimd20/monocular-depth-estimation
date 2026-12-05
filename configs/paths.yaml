@@ -1,0 +1,20 @@
+project:
+  root: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED"
+
+data:
+  nyu_mat: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED/data/nyu_depth_v2/nyu_depth_v2_labeled.mat"
+  splits_mat: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED/data/nyu_depth_v2/splits.mat"
+
+checkpoints_pretrained:
+  da2_pretrained: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED/checkpoints_pretrained/depth_anything_v2_metric_hypersim_vitl.pth"
+  midas_pretrained: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED/checkpoints_pretrained/dpt_beit_large_512.pt"
+
+checkpoints_revised:
+  da2_revised: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED/checkpoints_revised/depth_anything_v2_best_revised.pth"
+  midas_revised: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED/checkpoints_revised/midas_best_revised.pth"
+
+results:
+  metrics_dir: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED/results/metrics"
+  final_tables_dir: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED/results/final_tables"
+  figures_dir: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED/results/figures"
+  logs_dir: "/content/drive/MyDrive/COMPVIS_PROJECT_REVISED/results/logs"

@@ -1,0 +1,17 @@
+# Environment used in Google Colab
+# Python: 3.12.13
+
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+
+numpy
+pandas
+matplotlib
+tqdm
+h5py
+scipy
+pillow
+opencv-python
+timm
+pyyaml
+tabulate
